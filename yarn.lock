@@ -600,10 +600,10 @@
   dependencies:
     "@jridgewell/trace-mapping" "0.3.9"
 
-"@dr.pogodin/react-native-fs@2.40.2":
-  version "2.40.2"
-  resolved "https://registry.yarnpkg.com/@dr.pogodin/react-native-fs/-/react-native-fs-2.40.2.tgz#cd8ea21e78fd6146b2487537121355cf863e9170"
-  integrity sha512-UitoZGxMvcaka22kiVsX7Z7qtqKHpm6a5o4EJGnMdtHfjUEHS2ubE74UXjg0j8HK1ihTimSY8/E1P075kz90jw==
+"@dr.pogodin/react-native-fs@2.42.0":
+  version "2.42.0"
+  resolved "https://registry.yarnpkg.com/@dr.pogodin/react-native-fs/-/react-native-fs-2.42.0.tgz#c488e925bec87d4fa4861b6dffecb1f5d8a2b076"
+  integrity sha512-2I8FkR7c6skGQSTX5lAHCsTDVs4gX2o77m1SBoD0pZkK2ATlgH6ds+tI/RjRYsJAlusZxf4diyjyd8/QKWiGPg==
   dependencies:
     buffer "^6.0.3"
     http-status-codes "^2.3.0"
